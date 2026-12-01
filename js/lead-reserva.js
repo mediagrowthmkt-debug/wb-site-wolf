@@ -71,7 +71,7 @@
     var f = ultimo.form, base = (f && inicio && inicio.get(f)) || t0;
     var s = { mg_fill_s: Math.max(0, Math.round((Date.now() - base) / 1000)) };
     if (ultimo.hp && Date.now() - ultimo.em < 60000) { s.mg_hp = ultimo.hp; s.mg_spam_flag = 'honeypot'; }
-    if (GATE.val) { s.mg_home_project = GATE.val; if (!s.mg_spam_flag && GATE.val === 'offering_services') s.mg_spam_flag = 'offering_services'; }
+    if (GATE.val) s.mg_home_project = GATE.val;
     else s.mg_home_project = 'not_asked';
     return s;
   }
@@ -141,8 +141,7 @@
   /* ── UI: pergunta "own home project?" + formulários curtos passo a passo ── */
   var OPTS = [
     ['own_home', "Yes, it's for my home"],
-    ['business_rental', 'A business or rental property'],
-    ['offering_services', "I'm offering services"]
+    ['business_rental', 'A business or rental property']
   ];
 
   function css() {
