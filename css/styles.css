@@ -1820,7 +1820,7 @@ p a:not(.btn):not([class*="btn"]):not(.cta-banner__phone) {
 .team-intro img{width:100%;border-radius:16px;display:block}
 @media (max-width:992px){.team-grid,.team-grid--mini{grid-template-columns:repeat(2,1fr)}.team-intro{grid-template-columns:1fr;gap:28px}}
 @media (max-width:768px){.team-grid{grid-template-columns:repeat(2,1fr);gap:14px}.team-strip{padding:56px 0}.team-grid .team-card:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 7px);justify-self:center}.team-card__quote{font-size:.84rem}}
-@media (max-width:768px){.team-crew{grid-template-columns:repeat(2,1fr)!important;gap:12px!important}}
+.team-crew figure{width:calc((100% - 64px)/5)}@media (max-width:768px){.team-crew{gap:12px!important}.team-crew figure{width:calc((100% - 12px)/2)}}
 .team-grid--lead{display:flex;flex-wrap:wrap;justify-content:center}.team-grid--lead .team-card{width:calc((100% - 44px)/3)}
 @media (max-width:992px){.team-grid--lead .team-card{width:calc((100% - 22px)/2)}}
 @media (max-width:768px){.team-grid--lead{gap:14px}.team-grid--lead .team-card{width:calc((100% - 14px)/2)}.team-grid--lead .team-card:last-child:nth-child(odd){width:calc((100% - 14px)/2)}}
