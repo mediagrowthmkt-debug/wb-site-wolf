@@ -37,9 +37,10 @@
 .pf2-crumb span{color:var(--line);font-weight:700}
 /* ---- presentation intro (replaces the page hero on this page) ---- */
 .pf2-stage{padding-top:clamp(30px,5vw,56px)}
-.pf2-intro{max-width:800px;margin:0 0 32px}
+.pf2-intro{max-width:800px;margin:0 auto 32px;text-align:center}
 .pf2-intro h1{margin:.4rem 0 .55rem;font-size:clamp(1.95rem,4.4vw,3rem);line-height:1.08}
-.pf2-intro .lead{margin:0;color:var(--muted);max-width:660px}
+.pf2-intro .lead{margin:0 auto;color:var(--muted);max-width:660px}
+.pf2-intro .pf2-mark{white-space:nowrap}
 body[data-pf="cat"] .pf2-intro,body[data-pf="proj"] .pf2-intro{display:none}
 /* ---- sticky navigation bar (prominent back + breadcrumb + project stepper) ---- */
 .pf2-nav{position:sticky;top:calc(var(--header-h) + 8px);z-index:40;display:flex;align-items:center;gap:14px;flex-wrap:wrap;
