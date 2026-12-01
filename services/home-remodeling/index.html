@@ -653,7 +653,7 @@
 <style>/* mg 21-11-26: Our Team (pagina /team/ + bloco no fim das paginas) */
 .team-strip{background:var(--dark);padding:72px 0}
 .team-strip__head{text-align:center;max-width:760px;margin:0 auto 36px}
-.team-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin:0 auto 34px}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:0 auto 34px;max-width:1000px}.team-card__quote{display:block;color:rgba(255,255,255,.78);font-size:.9rem;line-height:1.5;font-style:italic;margin-top:10px;quotes:none}
 .team-card{margin:0;background:var(--black);border:1px solid rgba(255,255,255,.08);border-radius:16px;overflow:hidden;text-align:center}
 .team-card__photo{aspect-ratio:4/5;background:#1b1b1b;display:flex;align-items:center;justify-content:center}
 .team-card__photo img{width:100%;height:100%;object-fit:cover;display:block}
@@ -661,11 +661,11 @@
 .team-card figcaption{padding:16px 12px 18px}
 .team-card figcaption strong{display:block;color:#fff;font-size:1.08rem}
 .team-card figcaption span{display:block;color:var(--gold);font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
-.team-grid--mini .team-card__photo{aspect-ratio:1/1}
+.team-grid--mini .team-card__photo{aspect-ratio:1/1}.team-grid--mini{grid-template-columns:repeat(3,1fr);max-width:1000px}.team-grid--duo{grid-template-columns:repeat(2,1fr);max-width:680px}.team-sub{text-align:center;margin:8px 0 26px}
 .team-intro{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
 .team-intro img{width:100%;border-radius:16px;display:block}
-@media (max-width:992px){.team-grid{grid-template-columns:repeat(3,1fr)}.team-intro{grid-template-columns:1fr;gap:28px}}
-@media (max-width:768px){.team-grid{grid-template-columns:repeat(2,1fr);gap:14px}.team-strip{padding:56px 0}.team-grid .team-card:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 7px);justify-self:center}}</style>
+@media (max-width:992px){.team-grid,.team-grid--mini{grid-template-columns:repeat(2,1fr)}.team-intro{grid-template-columns:1fr;gap:28px}}
+@media (max-width:768px){.team-grid{grid-template-columns:repeat(2,1fr);gap:14px}.team-strip{padding:56px 0}.team-grid .team-card:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 7px);justify-self:center}.team-card__quote{font-size:.84rem}}</style>
 <section class="team-strip" aria-labelledby="team-strip-title">
   <div class="container">
     <div class="team-strip__head">
@@ -675,23 +675,27 @@
     <div class="team-grid team-grid--mini">
       <figure class="team-card">
         <div class="team-card__photo"><img src="/images/team/julio-rosa.webp" alt="Julio Rosa, Co-Owner at Wolf Carpenters" loading="lazy" width="480" height="600" /></div>
-        <figcaption><strong>Julio Rosa</strong><span>Co-Owner</span></figcaption>
+        <figcaption><strong>Julio Rosa</strong><span>Co-Owner</span><q class="team-card__quote">I'm at your estimate, and I stay with your project until the final walkthrough.</q></figcaption>
       </figure>
       <figure class="team-card">
         <div class="team-card__photo"><img src="/images/team/gedson.webp" alt="Gedson, Co-Owner at Wolf Carpenters" loading="lazy" width="480" height="600" /></div>
-        <figcaption><strong>Gedson</strong><span>Co-Owner</span></figcaption>
+        <figcaption><strong>Gedson</strong><span>Co-Owner</span><q class="team-card__quote">Our own crew builds every job. No subcontractors, no shortcuts.</q></figcaption>
       </figure>
       <figure class="team-card">
         <div class="team-card__photo"><img src="/images/team/juliana.webp" alt="Juliana, Office Team at Wolf Carpenters" loading="lazy" width="480" height="600" /></div>
-        <figcaption><strong>Juliana</strong><span>Office Team</span></figcaption>
+        <figcaption><strong>Juliana</strong><span>Office Team</span><q class="team-card__quote">I keep your schedule and updates organized, so you always know what comes next.</q></figcaption>
       </figure>
       <figure class="team-card">
         <div class="team-card__photo"><span class="team-card__initials" aria-hidden="true">MD</span></div>
-        <figcaption><strong>Monique Dias</strong><span>Office &amp; Sales</span></figcaption>
+        <figcaption><strong>Monique Dias</strong><span>Office &amp; Sales</span><q class="team-card__quote">I'm your first call. I set up your free estimate and follow up until your project is booked.</q></figcaption>
       </figure>
       <figure class="team-card">
-        <div class="team-card__photo"><span class="team-card__initials" aria-hidden="true">A</span></div>
-        <figcaption><strong>Anderson</strong><span>Project Team</span></figcaption>
+        <div class="team-card__photo"><span class="team-card__initials" aria-hidden="true">M</span></div>
+        <figcaption><strong>Mauricio</strong><span>Site Supervisor</span><q class="team-card__quote">I'm on the job site making sure the work matches the plan, every step of the way.</q></figcaption>
+      </figure>
+      <figure class="team-card">
+        <div class="team-card__photo"><img src="/images/team/anderson.webp" alt="Anderson, Project Team at Wolf Carpenters" loading="lazy" width="480" height="600" /></div>
+        <figcaption><strong>Anderson</strong><span>Project Team</span><q class="team-card__quote">I join the estimate visits and help plan your project before any work begins.</q></figcaption>
       </figure>
     </div>
     <div class="text-center"><a href="/team/" class="btn btn--outline btn--sm">Meet the Wolf Carpenters team &rarr;</a></div>
