@@ -270,3 +270,78 @@ body.pf2-lb-on{overflow:hidden}
 .pf2-quotes+.pf2-rev{margin-top:20px}
 .pf2-backrow+*,.pf2-faq+.pf2-ccta,.pf2-rev+.pf2-sec-head,.pf2-about-svc+.pf2-sec-head{margin-top:56px}
 @media(max-width:900px){.pf2-about,.pf2-quotes{grid-template-columns:1fr}}
+
+/* ===== Pele Wolf (02-12-26): mesmo modelo, visual próprio (cantos retos, sombra marcada, fotos numeradas, estações no processo). Fontes do site. ===== */
+.pf2-stage,.pf2-lb{--radius:0;--radius-sm:0;--pf2-r:0;--shadow:none;--shadow-lg:none}
+.pf2{--pf2-r:0}
+.pf2-stage{background:#EEE9DF}
+.pf2-stage *{border-radius:0!important}
+.pf2-stage h1,.pf2-stage h2,.pf2-stage h3{font-weight:900!important;line-height:1.1}
+.pf2-stage .eyebrow{border:0;padding:0 0 12px;position:relative;letter-spacing:.24em}
+/* régua de trena no lugar do sublinhado */
+.pf2-stage .eyebrow::after{content:"";position:absolute;left:0;bottom:0;width:120px;height:8px;background:repeating-linear-gradient(90deg,#111 0 2px,transparent 2px 12px),linear-gradient(#EDC045,#EDC045);background-size:100% 4px,100% 8px;background-repeat:no-repeat;background-position:0 0,0 0}
+.pf2-stage .btn,.pf2-stage .btn--gold{letter-spacing:.08em;text-transform:uppercase;box-shadow:4px 4px 0 #111!important;border:2px solid #111!important}
+/* ===== Página principal: intro alinhada à esquerda + cards de foto cheia numerados ===== */
+.pf2-intro{text-align:left!important;max-width:1200px!important;margin:0 auto 44px!important;border-bottom:3px solid #111;padding-bottom:28px}.pf2-intro .lead{max-width:620px}
+.pf2-intro h1,.pf2-intro h2{font-size:clamp(2.6rem,5.4vw,4.6rem)!important;margin:0!important}
+.pf2-intro .lead{margin:0!important;font-size:1.1rem}
+.pf2-mark{background:#111;color:#EDC045;padding:0 10px}
+.pf2-cats{counter-reset:cat;gap:18px!important}
+.pf2-cat{counter-increment:cat;position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:#111!important;border:2px solid #111!important;box-shadow:6px 6px 0 #111!important;transition:transform .2s,box-shadow .2s}
+.pf2-cat:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 #EDC045!important}
+.pf2-cat-media{position:absolute!important;inset:0;height:100%!important;aspect-ratio:auto!important}
+.pf2-cat-media img{width:100%;height:100%;object-fit:cover}
+.pf2-cat-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,17,.55),rgba(17,17,17,0) 30%,rgba(17,17,17,0) 45%,rgba(17,17,17,.92))}
+.pf2-cat::before{content:counter(cat,decimal-leading-zero);position:absolute;z-index:3;top:14px;left:16px;font-weight:900;font-size:3.4rem;line-height:1;color:transparent;-webkit-text-stroke:2px #EDC045}
+.pf2-cat-body{position:absolute!important;z-index:2;left:0;right:0;bottom:0;background:none!important;padding:22px!important;color:#fff}
+.pf2-cat-body h2,.pf2-cat-body h3{color:#fff!important;font-size:1.9rem!important;margin:0 0 4px!important}
+.pf2-cat-body p{color:rgba(255,255,255,.78)!important}
+.pf2-cat-ico{display:none!important}
+.pf2-cat-count{color:#EDC045!important;letter-spacing:.16em}
+/* ===== Página do serviço ===== */
+.pf2-chero{border:2px solid #111!important;box-shadow:8px 8px 0 #111!important;background:#111!important}
+.pf2-chero-body{background:#111!important;color:#EEE9DF}
+.pf2-chero-body h1,.pf2-chero-body h2{color:#fff!important}
+.pf2-chero-body p,.pf2-chero-body li{color:rgba(238,233,223,.82)!important}
+.pf2-chero-body .eyebrow{color:#EDC045}
+.pf2-chero-body .eyebrow::after{background:repeating-linear-gradient(90deg,#EEE9DF 0 2px,transparent 2px 12px),linear-gradient(#EDC045,#EDC045);background-size:100% 4px,100% 8px;background-repeat:no-repeat}
+.pf2-chero-body .pf2-svc{color:#EDC045!important}
+.pf2-chip{text-transform:uppercase;letter-spacing:.1em;border:2px solid #111!important;background:transparent!important;color:#111!important}
+.pf2-chip.active{background:#111!important;color:#EDC045!important}
+.pf2-proj{border:2px solid #111!important;box-shadow:6px 6px 0 #111!important;background:#fff!important}
+.pf2-proj-body{border-top:6px solid #EDC045}
+.pf2-proj-body h3{font-size:1.45rem!important}
+.pf2-badge,.pf2-kind{text-transform:uppercase;letter-spacing:.1em}
+.pf2-steps4{counter-reset:st;background:#111;padding:28px!important;gap:0!important}
+.pf2-steps4>li{counter-increment:st;background:transparent!important;border:0!important;border-left:1px solid rgba(255,255,255,.15)!important;box-shadow:none!important;color:#EEE9DF}
+.pf2-steps4>li:first-child{border-left:0!important}
+.pf2-steps4>li *{color:#EEE9DF!important}
+.pf2-steps4>li strong,.pf2-steps4>li h3,.pf2-steps4>li h4{color:#fff!important;font-weight:900!important;text-transform:uppercase}
+.pf2-steps4>li>span:first-child,.pf2-steps4 .num{background:transparent!important;color:transparent!important;-webkit-text-stroke:1.5px #EDC045;font-weight:900;font-size:2.4rem!important;width:auto!important;height:auto!important}
+/* ===== Página da obra ===== */
+.pf2-detail-head h1{font-size:clamp(2.2rem,4.4vw,3.6rem)!important}
+.pf2-about-box{background:#111!important;color:#EEE9DF;border:0!important;box-shadow:6px 6px 0 #EDC045!important}
+.pf2-about-box *{color:#EEE9DF!important}.pf2-about-box a{color:#EDC045!important}
+.pf2-shot{border:2px solid #111!important}
+.pf2-result{background:#111!important;border:0!important;box-shadow:10px 10px 0 #EDC045!important}
+.pf2-result-body{color:#EEE9DF}.pf2-result-body h2,.pf2-result-body h3{color:#fff!important}.pf2-result-body p{color:rgba(238,233,223,.82)!important}
+.pf2-result-body .eyebrow{color:#EDC045}
+.pf2-result-tag{letter-spacing:.16em;border:2px solid #111}
+.pf2-thumbs .pf2-shot{border-color:#EDC045!important}
+.pf2-projnav-btn{text-transform:uppercase;letter-spacing:.1em}
+.pf2-stepper{border:2px solid #111!important;background:#fff!important}
+@media(max-width:800px){.pf2-cat{aspect-ratio:4/3}}
+
+/* processo em "estações": número grande vazado, faixa preta de título e fotos maiores */
+.pf2-timeline{border:0!important;padding:0!important}
+.pf2-step{grid-template-columns:110px 1fr!important;gap:26px!important;padding:26px 0 34px!important;border-top:3px solid #111}
+.pf2-step::before{display:none!important}
+.pf2-step-mark{width:auto!important;height:auto!important;background:none!important;border:0!important;box-shadow:none!important;font-weight:900!important;font-size:5.2rem!important;line-height:.85;color:transparent!important;-webkit-text-stroke:2px #111}
+.pf2-step-label,.pf2-step-label.is-before,.pf2-step-label.is-during{display:inline-block;font-weight:900!important;font-size:1.3rem!important;letter-spacing:.06em;text-transform:uppercase;padding:4px 16px 4px 14px!important;background:#111!important;color:#EDC045!important;border-left:10px solid transparent;border-image:repeating-linear-gradient(-45deg,#EDC045 0 6px,#111 6px 12px) 10;text-shadow:none}
+.pf2-shots{display:grid!important;grid-template-columns:repeat(3,1fr);gap:10px!important;max-width:900px}
+.pf2-shots .pf2-shot{width:100%!important;height:auto!important;aspect-ratio:4/3;box-shadow:none!important}
+.pf2-shots .pf2-shot img{width:100%;height:100%;object-fit:cover}
+@media(max-width:800px){.pf2-step{grid-template-columns:1fr!important;gap:6px!important}.pf2-step-mark{font-size:3.4rem!important}.pf2-shots{grid-template-columns:1fr 1fr}}
+.pf2-intro h1,.pf2-intro h2{line-height:1.12!important;margin:0 0 20px!important}
+.pf2-mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;line-height:1.3}
+.pf2-step{align-items:start!important}
