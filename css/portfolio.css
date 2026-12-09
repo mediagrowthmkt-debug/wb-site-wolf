@@ -345,3 +345,8 @@ body.pf2-lb-on{overflow:hidden}
 .pf2-intro h1,.pf2-intro h2{line-height:1.12!important;margin:0 0 20px!important}
 .pf2-mark{-webkit-box-decoration-break:clone;box-decoration-break:clone;line-height:1.3}
 .pf2-step{align-items:start!important}
+
+/* Cards de serviço só com o título (pedido Theo 02-12-26): sem número e sem subtítulo */
+.pf2-cat::before{content:none!important;display:none!important}
+.pf2-cat-body p,.pf2-cat-count{display:none!important}
+.pf2-cat-body h2,.pf2-cat-body h3{margin:0!important}
