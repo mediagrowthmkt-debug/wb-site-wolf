@@ -7,6 +7,11 @@ RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\.wolfcarpenters\.com$ [NC]
 RewriteRule ^(.*)$ https://wolfcarpenters.com/$1 [R=301,L]
 
+# SEO 14-12-26 (aprovado Theo): paginas de Peabody consolidadas nas paginas gerais do servico (301).
+RewriteRule ^services/bathroom-remodeling/peabody-ma(/.*)?$ https://wolfcarpenters.com/services/bathroom-remodeling/ [R=301,L]
+RewriteRule ^services/kitchen-remodeling/peabody-ma(/.*)?$ https://wolfcarpenters.com/services/kitchen-remodeling/ [R=301,L]
+RewriteRule ^services/home-addition/peabody-ma(/.*)?$ https://wolfcarpenters.com/services/addition/ [R=301,L]
+
 # Página que é arquivo .html (ex.: /blog/5-signs-kitchen-remodel): a versão com barra no fim vai pra URL canônica sem barra (evita URL duplicada).
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{DOCUMENT_ROOT}/$1.html -f
