@@ -350,3 +350,114 @@ body.pf2-lb-on{overflow:hidden}
 .pf2-cat::before{content:none!important;display:none!important}
 .pf2-cat-body p,.pf2-cat-count{display:none!important}
 .pf2-cat-body h2,.pf2-cat-body h3{margin:0!important}
+
+/* ===== Visual limpo (09-12-26, pedido Theo: "muito poluído"): menos borda, sem sombra dura, sem régua, mais respiro ===== */
+.pf2-stage{background:#F6F3EE!important;padding:64px 0 80px}
+.pf2-stage *{border-radius:6px}
+.pf2-stage .eyebrow{letter-spacing:.18em;color:#5E5A52;padding:0;margin-bottom:10px}
+.pf2-stage .eyebrow::after{content:none!important;display:none!important}
+.pf2-stage .btn,.pf2-stage .btn--gold{box-shadow:none!important;border:0!important;border-radius:6px!important;letter-spacing:.04em}
+.pf2-intro{border-bottom:0!important;padding-bottom:0!important;margin-bottom:36px!important}
+.pf2-intro h1,.pf2-intro h2{font-size:clamp(2rem,3.6vw,3rem)!important}
+.pf2-mark{background:none!important;color:inherit!important;padding:0!important;border-bottom:4px solid #EDC045}
+/* cards da página principal */
+.pf2-cats{gap:24px!important}
+.pf2-cat{border:0!important;box-shadow:0 6px 20px rgba(17,17,17,.08)!important;border-radius:8px!important;aspect-ratio:4/3!important}
+.pf2-cat:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(17,17,17,.14)!important}
+.pf2-cat-media::after{background:linear-gradient(180deg,rgba(17,17,17,0) 55%,rgba(17,17,17,.75))!important}
+.pf2-cat-body h2,.pf2-cat-body h3{font-size:1.35rem!important;font-weight:800!important}
+/* página do serviço */
+.pf2-chero{border:0!important;box-shadow:0 6px 20px rgba(17,17,17,.08)!important;background:#fff!important;border-radius:8px!important;overflow:hidden}
+.pf2-chero-body{background:#fff!important;color:#111}
+.pf2-chero-body h1,.pf2-chero-body h2{color:#111!important}
+.pf2-chero-body p,.pf2-chero-body li{color:#5E5A52!important}
+.pf2-chero-body .eyebrow,.pf2-chero-body .pf2-svc{color:#111!important}
+.pf2-chip{border:1px solid #d8cfbd!important;letter-spacing:.06em;font-size:.8rem;border-radius:999px!important}
+.pf2-chip.active{background:#111!important;color:#fff!important;border-color:#111!important}
+.pf2-proj{border:0!important;box-shadow:0 6px 20px rgba(17,17,17,.08)!important;border-radius:8px!important;overflow:hidden}
+.pf2-proj-body{border-top:0!important}
+.pf2-proj-body h3{font-size:1.2rem!important}
+.pf2-badge,.pf2-kind{font-size:.7rem;letter-spacing:.08em}
+.pf2-steps4{background:#fff!important;box-shadow:0 6px 20px rgba(17,17,17,.06);border-radius:8px}
+.pf2-steps4>li{border-left:1px solid #eee7da!important;color:#111}
+.pf2-steps4>li *{color:#5E5A52!important}
+.pf2-steps4>li strong,.pf2-steps4>li h3,.pf2-steps4>li h4{color:#111!important;text-transform:none;font-weight:800!important}
+.pf2-steps4>li>span:first-child,.pf2-steps4 .num{-webkit-text-stroke:0;color:#C99A1E!important;font-size:1.6rem!important}
+/* página da obra */
+.pf2-detail-head h1{font-size:clamp(1.9rem,3.4vw,2.8rem)!important}
+.pf2-about-box{background:#fff!important;box-shadow:0 6px 20px rgba(17,17,17,.06)!important}
+.pf2-about-box *{color:#111!important}.pf2-about-box a{color:#111!important}
+.pf2-shot{border:0!important;border-radius:6px!important;overflow:hidden}
+.pf2-result{background:#fff!important;box-shadow:0 6px 20px rgba(17,17,17,.08)!important;border-radius:8px!important;overflow:hidden}
+.pf2-result-body{color:#111}.pf2-result-body h2,.pf2-result-body h3{color:#111!important}.pf2-result-body p{color:#5E5A52!important}
+.pf2-result-body .eyebrow{color:#5E5A52}
+.pf2-result-tag{border:0!important}
+.pf2-thumbs .pf2-shot{border:0!important}
+.pf2-stepper{border:1px solid #e4ddcf!important}
+.pf2-step{border-top:1px solid #e4ddcf!important;grid-template-columns:64px 1fr!important}
+.pf2-step-mark{font-size:2.6rem!important;-webkit-text-stroke:0!important;color:#C99A1E!important}
+.pf2-step-label,.pf2-step-label.is-before,.pf2-step-label.is-during{font-size:.85rem!important;padding:4px 12px!important;background:#111!important;color:#fff!important;letter-spacing:.1em}
+.pf2-quote,.pf2-faq details{box-shadow:0 4px 14px rgba(17,17,17,.05)!important}
+.pf2-result::before{content:none!important;display:none!important}
+
+/* ===== Elegante (09-12-26, pedido Theo: "mais clean e elegante"): branco, respiro, tipografia leve, foto em destaque, zero enfeite ===== */
+.pf2-stage{background:#fff!important;padding:88px 0 104px!important}
+.pf2-stage .container{max-width:1140px}
+.pf2-stage h1,.pf2-stage h2,.pf2-stage h3{font-weight:700!important;letter-spacing:-.01em;color:#111!important}
+.pf2-stage .eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.28em;color:#8a857b!important}
+.pf2-stage .lead,.pf2-stage p{color:#5E5A52}
+.pf2-mark{border-bottom:2px solid #EDC045!important}
+.pf2-intro{margin-bottom:56px!important}
+.pf2-intro h1,.pf2-intro h2{font-size:clamp(1.9rem,3vw,2.6rem)!important}
+/* cards: foto limpa em cima, título embaixo (fora da foto) */
+.pf2-cats{gap:40px 28px!important}
+.pf2-cat{background:transparent!important;box-shadow:none!important;aspect-ratio:auto!important;overflow:visible!important;border-radius:0!important}
+.pf2-cat:hover{transform:none!important;box-shadow:none!important}
+.pf2-cat-media{position:relative!important;inset:auto;aspect-ratio:4/3!important;height:auto!important;overflow:hidden;border-radius:4px!important}
+.pf2-cat-media::after{display:none!important}
+.pf2-cat-media img{transition:transform .6s ease}
+.pf2-cat:hover .pf2-cat-media img{transform:scale(1.04)}
+.pf2-cat-body{position:static!important;padding:16px 0 0!important;color:#111}
+.pf2-cat-body h2,.pf2-cat-body h3{color:#111!important;font-size:1.15rem!important;font-weight:600!important}
+.pf2-cat-body h2::after,.pf2-cat-body h3::after{content:" \2192";color:#C99A1E;opacity:0;transition:opacity .3s}
+.pf2-cat:hover .pf2-cat-body h2::after,.pf2-cat:hover .pf2-cat-body h3::after{opacity:1}
+/* navegação: só texto, sem caixa */
+.pf2-nav,.pf2-backrow,.pf2-stepper{background:transparent!important;border:0!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important}
+.pf2-nav-back,.pf2-back{background:transparent!important;color:#111!important;padding-left:0!important;font-weight:600}
+.pf2-nav-back *,.pf2-back *{color:#111!important}
+/* página do serviço */
+.pf2-chero{box-shadow:none!important;border-radius:4px!important;background:#F7F5F1!important}
+.pf2-chero-body{background:#F7F5F1!important;padding:48px!important}
+.pf2-chero-body li::marker{color:#C99A1E}
+.pf2-points li svg,.pf2-points li>span:first-child{background:transparent!important;color:#C99A1E!important;border:1px solid #EDC045!important}
+.pf2-chip{border:1px solid #e6e1d8!important;background:#fff!important;font-weight:500;letter-spacing:.04em;text-transform:none!important;font-size:.85rem}
+.pf2-chip.active{background:#111!important;color:#fff!important}
+.pf2-proj{box-shadow:none!important;background:transparent!important;border-radius:0!important;overflow:visible!important}
+.pf2-proj-media{border-radius:4px!important;overflow:hidden}
+.pf2-proj-body{padding:16px 0 0!important}
+.pf2-proj-body h3{font-weight:600!important;font-size:1.15rem!important}
+.pf2-badge,.pf2-kind,.pf2-tag{background:rgba(255,255,255,.92)!important;color:#111!important;border:0!important;font-weight:500!important;font-size:.68rem!important;box-shadow:none!important}
+.pf2-badge svg,.pf2-tag svg{display:none}
+.pf2-link,.pf2-svc,.pf2-area a,.pf2-about-text .pf2-svc{border-bottom:1px solid #EDC045!important;font-weight:500!important;text-transform:none!important;letter-spacing:0!important}
+.pf2-steps4{box-shadow:none!important;background:transparent!important;border-top:1px solid #ece7de;border-bottom:1px solid #ece7de;border-radius:0!important;padding:32px 0!important}
+.pf2-steps4>li{border-left:0!important;padding:0 24px 0 0!important}
+.pf2-steps4>li>span:first-child,.pf2-steps4 .num{font-weight:300!important;font-size:2rem!important}
+.pf2-quote{box-shadow:none!important;border:1px solid #ece7de;border-radius:4px!important}
+.pf2-rev-card,.pf2-rev-main{box-shadow:none!important;border:1px solid #ece7de!important;border-radius:4px!important}
+.pf2-rev-main{background:#111!important}
+.pf2-ccta{border-radius:4px!important;box-shadow:none!important}
+/* página da obra */
+.pf2-about-box{box-shadow:none!important;background:#F7F5F1!important;border-radius:4px!important}
+.pf2-step{border-top:1px solid #ece7de!important}
+.pf2-step-mark{font-weight:300!important;font-size:2.2rem!important}
+.pf2-step-label,.pf2-step-label.is-before,.pf2-step-label.is-during{background:transparent!important;color:#111!important;padding:0!important;font-weight:600!important;letter-spacing:.24em!important;font-size:.78rem!important;clip-path:none!important;border-bottom:2px solid #EDC045!important}
+.pf2-step-label::before,.pf2-step-label::after{display:none!important}
+.pf2-shots{gap:12px!important}
+.pf2-shot{border-radius:4px!important;box-shadow:none!important}
+.pf2-result{box-shadow:none!important;background:#F7F5F1!important;border-radius:4px!important}
+.pf2-result-tag{background:rgba(255,255,255,.92)!important;font-weight:500!important;box-shadow:none!important;border-radius:2px!important}
+.pf2-thumbs .pf2-shot{border-radius:3px!important}
+.pf2-stage .btn,.pf2-stage .btn--gold{border-radius:3px!important;font-weight:600!important;padding:14px 26px!important}
+.pf2-step-label,.pf2-step-label.is-before,.pf2-step-label.is-during{border-image:none!important;border-left:0!important;padding-bottom:4px!important}
+.pf2-ccta h2,.pf2-ccta h3,.pf2-rev-main h2,.pf2-rev-main h3{color:#fff!important}
+.pf2-ccta p{color:rgba(255,255,255,.75)!important}
