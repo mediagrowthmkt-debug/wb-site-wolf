@@ -142,20 +142,40 @@
     wireShots();
   }
 
+  /* grade v4 liquid glass (24-12-26): só foto + título + seta */
+  var HOME_COVER = { 'kitchen-remodeling': '/images/portfolio/navy-kitchen-newton-ma/navy-kitchen-newton-ma-after-1.webp?v=20261201c' };
+  var TILE_ARR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+  function wireTiles() {
+    if (!window.matchMedia || !window.matchMedia('(hover:hover)').matches) return;
+    app.querySelectorAll('.pf2-tile').forEach(function (t) {
+      var g = t.querySelector('.pf2-glass'), raf = 0;
+      if (!g) return;
+      t.addEventListener('pointermove', function (e) {
+        if (raf) return;
+        raf = requestAnimationFrame(function () {
+          raf = 0; var r = g.getBoundingClientRect();
+          g.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+          g.style.setProperty('--my', (e.clientY - r.top) + 'px');
+        });
+      });
+    });
+  }
   function viewHome() {
     GROUPS = [];
     var cards = CATS.map(function (c) {
-      return '<a class="pf2-cat" href="' + uCat(c) + '">' +
-        '<div class="pf2-cat-media"><img src="' + esc(c.cover) + '" loading="lazy" alt="' + esc(c.title) + ' projects by Wolf Carpenters"></div>' +
-        '<div class="pf2-cat-body"><span class="pf2-cat-ico">' + icon(c.icon) + '</span>' +
-        '<h3>' + esc(c.title) + '</h3><p>' + esc(c.tag) + '</p>' +
-        '<span class="pf2-cat-count">' + c.count + ' project' + (c.count === 1 ? '' : 's') + ' ' + ARROW + '</span></div></a>';
+      var n = c.count + ' project' + (c.count === 1 ? '' : 's');
+      var cover = HOME_COVER[c.path || c.slug] ? fixAssetPaths(HOME_COVER[c.path || c.slug]) : c.cover;
+      return '<a class="pf2-tile" href="' + uCat(c) + '" aria-label="' + esc(c.title) + ', ' + n + '">' +
+        '<img src="' + esc(cover) + '" loading="lazy" decoding="async" alt="' + esc(c.title) + ' projects by Wolf Carpenters">' +
+        '<span class="pf2-pill">' + n + '</span>' +
+        '<span class="pf2-glass"><span class="pf2-gt">' + esc(c.title) + '</span><span class="pf2-circ">' + TILE_ARR + '</span></span></a>';
     }).join('');
     paint(
-      '<div class="pf2-cats">' + cards + '</div>',
+      '<div class="pf2-cats pf2-tiles">' + cards + '</div>',
       'Portfolio | Wolf Carpenters',
       'home'
     );
+    wireTiles();
   }
 
   var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
