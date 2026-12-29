@@ -737,7 +737,7 @@ function footer() {
 
   <div class="container">
     <div class="footer-bottom">
-      <p>&copy; 2025 Wolf Carpenters. All rights reserved.</p>
+      <p>&copy; 2025 Wolf Carpenters. All rights reserved. MA HIC Reg. #204524.</p>
       <p>Construction &amp; Renovations in Peabody, MA · <a href="tel:${PHONE_TEL}">${PHONE_DISPLAY}</a></p>
     </div>
   </div>

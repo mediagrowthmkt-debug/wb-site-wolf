@@ -140,6 +140,7 @@
     app.innerHTML = html;
     document.body.setAttribute('data-pf', level || 'home');
     wireShots();
+    if (typeof wireTiles === 'function') wireTiles();
   }
 
   /* grade v4 liquid glass (24-12-26): só foto + título + seta */
@@ -175,7 +176,6 @@
       'Portfolio | Wolf Carpenters',
       'home'
     );
-    wireTiles();
   }
 
   var CHECK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
@@ -272,11 +272,10 @@
       var kind = p.kind === 'process'
         ? '<span class="pf2-kind proc">' + p.stages.filter(function (s) { return s.photos && s.photos.length; }).map(function (s) { return esc(s.label || s.key); }).join(' · ') + '</span>'
         : '<span class="pf2-kind">Finished result</span>';
-      return '<a class="pf2-proj" data-region="' + esc(p.city) + '" href=\"' + uProj(c, p) + '\">' +
-        '<div class="pf2-proj-media"><img src="' + esc(p.cover) + '" loading="lazy" alt="' + esc(p.name) + ' in ' + esc(p.city) + '">' +
-        '<span class="pf2-badge">' + esc(p.city) + '</span>' + kind + '</div>' +
-        '<div class="pf2-proj-body"><h3>' + esc(p.name) + '</h3><p>' + esc(p.summary) + '</p>' +
-        '<span class="pf2-link">See the project ' + ARROW + '</span></div></a>';
+      return '<a class="pf2-proj pf2-tile pf2-ptile" data-region="' + esc(p.city) + '" href=\"' + uProj(c, p) + '\" aria-label="' + esc(p.name) + ', ' + esc(p.city) + '">' +
+        '<img src="' + esc(p.cover) + '" loading="lazy" decoding="async" alt="' + esc(p.name) + ' in ' + esc(p.city) + '">' +
+        '<span class="pf2-pill">' + esc(p.city) + '</span>' + kind +
+        '<span class="pf2-glass"><span class="pf2-gt">' + esc(p.name) + '</span><span class="pf2-circ">' + TILE_ARR + '</span></span></a>';
     }).join('');
     paint(
       navBar({
